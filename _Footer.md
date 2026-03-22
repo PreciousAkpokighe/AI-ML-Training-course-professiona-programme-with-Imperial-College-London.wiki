@@ -1,0 +1,1 @@
+Combination of most of the self-studies and required assignments 
